@@ -134,7 +134,7 @@ body.lp{margin:0;background:var(--cream);color:var(--ink);font:400 1.0625rem/1.5
 .inc li:before{content:"";position:absolute;left:4px;top:17px;width:8px;height:14px;border:solid var(--coral);border-width:0 3px 3px 0;transform:rotate(45deg)}
 .note{font-size:.92rem;margin:0 0 10px}
 
-.lp .faq{max-width:820px;margin:auto}
+.lp .faq{padding-inline:max(20px,calc((100% - 780px)/2))}
 .faq details{border-bottom:2px solid var(--ink)}
 .faq summary{cursor:pointer;font-weight:800;font-size:1.15rem;padding:20px 0}.faq p{margin:0 0 20px}
 .last{text-align:center;background:var(--lime)}.last h2{max-width:13em;margin:0 auto 32px}
