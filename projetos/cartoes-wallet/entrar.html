@@ -1,0 +1,11 @@
+<!doctype html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex">
+<title>Entrar | Fábrica de Ideias</title><link rel="stylesheet" href="landing.css"><link rel="stylesheet" href="flow.css"><link rel="icon" href="data:,"><script type="module" src="flow.js"></script></head>
+<body class="lp flowpage " data-page="entrar"><div class="flowtop"><header><a class="wordmark" href="index.html">Fábrica de Ideias</a><a class="enter" href="comprar.html">Criar cartão</a></header></div>
+<main class="shell">
+<section class="card narrow"><h1>Entre na sua conta.</h1>
+<form id="askCode"><p>Digite o e-mail que você usou na compra. A gente manda um código, sem senha.</p><label>Seu e-mail<input type="email" name="email" required placeholder="voce@email.com" autocomplete="email"></label><button class="cta">Receber código</button></form>
+<form id="useCode" hidden><p>Mandamos um código de 6 números para <b id="sentTo"></b>.</p><label>Código<input name="code" inputmode="numeric" maxlength="6" pattern="[0-9]{6}" required placeholder="000000" autocomplete="one-time-code"></label><button class="cta">Entrar</button><button type="button" class="linkbtn" id="other">Usar outro e-mail</button></form>
+<p class="msg err" id="msg" role="alert"></p></section>
+<p class="under"><a href="admin.html">Área do administrador</a></p></main>
+<footer class="foot">Protótipo · Cartões Wallet</footer></body></html>

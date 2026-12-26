@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex">
+<title>Criar meu cartão | Fábrica de Ideias</title><link rel="stylesheet" href="landing.css"><link rel="stylesheet" href="flow.css"><link rel="icon" href="data:,"><script type="module" src="flow.js"></script></head>
+<body class="lp flowpage " data-page="comprar"><div class="flowtop"><header><a class="wordmark" href="index.html">Fábrica de Ideias</a><a class="enter" href="entrar.html">Entrar</a></header></div>
+<main class="shell">
+<ol class="steps" id="steps"><li class="on">Seu cartão</li><li>Contatos</li><li>Pagamento</li></ol>
+<div class="split"><form id="order" class="card" novalidate>
+<section data-step="1"><h1>Monte o seu cartão.</h1>
+<label>Nome do negócio<input name="name" maxlength="70" required placeholder="Ateliê da Ana"></label>
+<label>O que você faz<input name="description" maxlength="140" required placeholder="Doces artesanais sob encomenda"></label>
+<fieldset><legend>Cor do cartão</legend><div class="colors"><label style="--c:#5a1f33"><input type="radio" name="color" value="#5a1f33" checked><span>Vinho</span></label><label style="--c:#5a1846"><input type="radio" name="color" value="#5a1846"><span>Ameixa</span></label><label style="--c:#1a263f"><input type="radio" name="color" value="#1a263f"><span>Marinho</span></label><label style="--c:#43291c"><input type="radio" name="color" value="#43291c"><span>Café</span></label><label style="--c:#38235c"><input type="radio" name="color" value="#38235c"><span>Roxo</span></label><label style="--c:#26282d"><input type="radio" name="color" value="#26282d"><span>Grafite</span></label></div></fieldset>
+<div class="drops"><label class="drop">Logo<input type="file" name="logo" accept="image/png,image/jpeg,image/webp"><span>Escolher imagem</span></label><label class="drop">Foto (opcional)<input type="file" name="hero" accept="image/png,image/jpeg,image/webp"><span>Escolher imagem</span></label></div>
+<p class="hint">Sem o logo agora? Siga em frente e envie depois.</p>
+<button type="button" class="cta" data-go="2">Continuar</button></section>
+<section data-step="2" hidden><h1>Como falam com você?</h1><p class="hint">Preencha pelo menos um.</p>
+<label>WhatsApp<input name="whatsapp" type="tel" placeholder="(11) 99999-9999"></label>
+<label>Instagram<input name="instagram" placeholder="@seunegocio"></label>
+<label>Site<input name="website" placeholder="seunegocio.com.br"></label>
+<label>Seu e-mail<input name="email" type="email" required placeholder="voce@email.com"></label>
+<p class="hint">É por ele que você recebe o cartão e acessa sua conta. Não aparece no cartão.</p>
+<div class="row"><button type="button" class="ghost" data-go="1">Voltar</button><button type="button" class="cta" data-go="3">Continuar</button></div></section>
+<section data-step="3" hidden><h1>Falta só confirmar.</h1>
+<div class="coupon"><label>Tem um cupom?<input name="coupon" autocomplete="off" placeholder="Digite o código"></label><button type="button" class="ghost" id="apply">Aplicar</button></div>
+<p class="msg" id="couponMsg" role="status"></p>
+<dl class="sum"><dt>Cartão por 12 meses</dt><dd>R$ 120,00</dd><dt>Desconto</dt><dd id="off">R$ 0,00</dd><dt class="big">Total</dt><dd class="big" id="total">R$ 120,00</dd></dl>
+<label class="check"><input type="checkbox" name="ok" required><span>Posso usar esta marca e autorizo a publicação dos dados no cartão.</span></label>
+<div class="row"><button type="button" class="ghost" data-go="2">Voltar</button><button type="submit" class="cta" id="pay">Pagar R$ 120,00</button></div></section>
+<p class="msg err" id="msg" role="alert"></p></form><aside class="side"><div class="phone mine"><div class="body"><div class="screen" role="img" aria-label="Prévia do cartão com o nome e a cor escolhidos" style="--card:#43291c"><div aria-hidden="true"><div class="st"><b>13:43</b><span><i class="sg"></i><i class="bt"></i></span></div><div class="bar"><img src="landing/ic-back.svg" alt="" class="i1"><img src="landing/ic-star.svg" alt="" class="i2"><img src="landing/ic-hist.svg" alt="" class="i3"></div>
+<div class="face"><span class="logo"><img src="landing/cafe-logo.svg" alt="" class=""></span><p class="ct">Café Aurora</p><p class="hd">Cartão de visita</p><p class="sh">Cafés especiais e pães de fermentação natural.</p></div>
+<img class="hero-art" src="landing/cafe-hero.svg" alt=""><div class="sheet"><div class="grp"><p><img src="landing/ic-globe.svg" alt="" class=""><span>Conversar no WhatsApp</span></p><p><img src="landing/ic-globe.svg" alt="" class=""><span>Visitar o site</span></p><p><img src="landing/ic-globe.svg" alt="" class=""><span>Instagram</span></p></div><div class="grp"><p><img src="landing/ic-gear.svg" alt="" class=""><span>Configurações</span></p></div><div class="grp"><p><img src="landing/ic-arch.svg" alt="" class=""><span>Arquivar</span></p><p><img src="landing/ic-trash.svg" alt="" class=""><span>Remover</span></p></div></div></div></div><i class="cam"></i></div></div><p>Assim fica na carteira</p></aside></div>
+<section class="card narrow" id="gateway" hidden><h1>Pagamento</h1><p>Você paga com Pix ou cartão no ambiente seguro do Mercado Pago.</p><p class="price" id="gwTotal"></p><button class="cta" id="gwOk">Continuar para o Mercado Pago</button><button class="linkbtn" id="gwBack">Voltar ao pedido</button></section>
+<section class="card narrow" id="done" hidden><div class="tick">✓</div><h1>Pedido feito!</h1><p id="doneText"></p><a class="cta" href="painel.html">Ver meu cartão</a></section></main>
+<footer class="foot">Protótipo · Cartões Wallet</footer></body></html>

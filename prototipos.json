@@ -59,6 +59,16 @@
       "ordem": 60,
       "icone": "camera",
       "caminho": "projetos/central-instagram/"
+    },
+    {
+      "id": "cartoes-wallet",
+      "nome": "Cartões Wallet",
+      "descricao": "Cartão de visita na Google Wallet: página de venda, compra em etapas, conta do cliente e cupons.",
+      "status": "prototipo",
+      "publicado": true,
+      "ordem": 80,
+      "icone": "wallet-cards",
+      "caminho": "projetos/cartoes-wallet/"
     }
   ]
 }
