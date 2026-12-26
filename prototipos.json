@@ -62,7 +62,7 @@
     },
     {
       "id": "cartoes-wallet",
-      "nome": "Cartões Wallet",
+      "nome": "Cartão Virtual",
       "descricao": "Cartão de visita na Google Wallet: página de venda, compra em etapas, conta do cliente e cupons.",
       "status": "prototipo",
       "publicado": true,
